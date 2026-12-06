@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261206/sadiomonro-boop/dec6-world-news-frontpage/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 [![reward](https://make.fun/badge/news-image-20261206/sadiomonro-boop/dec6-world-news-frontpage/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
-The World Today: 34 stories from Sunday 6 December 2026 in one image — the Abu Dhabi Grand Prix finale, Gambia counting its marble votes, chess Game 10 in Geneva, derby day in the Premier League, NFL Sunday, Bondi remembers, and an Australian heatwave, plus a UTC timeline, a dot-matrix world map with numbered pins, a KPI strip, and a red DATE CHECK bar naming the big 5 December stories that were left out on purpose. Every story names its source and the date, 6 December 2026. Built early in the day (00:40 UTC), so the day's diary items — the race, the chess game, the derbies — are presented as scheduled, never as results that have not happened.
+The World Today: 33 stories from Sunday 6 December 2026 in one image — the Abu Dhabi Grand Prix finale, Gambia counting its marble votes, chess Game 10 in Geneva, derby day in the Premier League, NFL Sunday, Bondi remembers, and an Australian heatwave, plus a UTC timeline, a dot-matrix world map with numbered pins, a KPI strip, and a red DATE CHECK bar naming the big 5 December stories that were left out on purpose. Every story names its source and the date, 6 December 2026. Built early in the day (00:57 UTC), so the day's diary items — the race, the chess game, the derbies — are presented as scheduled, never as results that have not happened.
 
 ## Run it
 
